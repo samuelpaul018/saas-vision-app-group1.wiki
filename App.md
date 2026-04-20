@@ -4,7 +4,7 @@ Deployed Google App Engine application:
 [Google Cloud Vision Label Detector](https://samuel-gae-app.uc.r.appspot.com)
 
 ## Team Members
-- Anggadeep Singh Gupta
+- Angaddeep Singh Gupta
 - Samuel Paul Chetty
 - Abhinay Konuri
 - Lasya Uma Sri Lingala
