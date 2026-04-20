@@ -11,10 +11,11 @@ The application was tested successfully in the deployed Google App Engine enviro
 ### Upload Page
 
 The screenshot below shows the deployed application upload page with all team members listed.
+<img width="1470" height="956" alt="Screenshot 2026-04-19 at 8 42 33 PM" src="https://github.com/user-attachments/assets/4030b193-54e3-46b1-a789-83de4c297d41" />
 
-<img width="1918" height="1080" alt="Screenshot 2026-04-19 at 8 26 50 PM" src="https://github.com/user-attachments/assets/ebbebeb3-b0aa-45d4-bfb2-3d16d0f91de6" />
 
 ### Results Page
 The screenshot below shows the deployed results page after an image was uploaded and analyzed successfully.
 
-<img width="1916" height="1080" alt="Screenshot 2026-04-19 at 8 27 39 PM" src="https://github.com/user-attachments/assets/d00bf5d5-ac8f-438a-a6f7-2e5de8ad0cac" />
+<img width="1470" height="956" alt="Screenshot 2026-04-19 at 8 42 50 PM" src="https://github.com/user-attachments/assets/5020c358-9a61-437d-9199-488cbb3d8e77" />
+
