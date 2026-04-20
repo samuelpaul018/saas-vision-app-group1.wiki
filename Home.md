@@ -3,7 +3,7 @@
 This repository contains our Software as a Service exercise project using **Node.js + Express**, **Google Cloud Vision API**, and **Google App Engine**.
 
 ## Team Members
-- Anggadeep Singh Gupta
+- Angaddeep Singh Gupta
 - Samuel Paul Chetty
 - Abhinay Konuri
 - Lasya Uma Sri Lingala
