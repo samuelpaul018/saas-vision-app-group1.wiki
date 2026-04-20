@@ -1,5 +1,3 @@
-# App
-
 ## Application Link
 Deployed Google App Engine application:
 
